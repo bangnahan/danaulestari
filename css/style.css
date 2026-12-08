@@ -925,6 +925,88 @@ ul {
   font-size: 0.92rem;
 }
 
+/* ========== INFORMASI LOMBA PAGE ========== */
+.info-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+.info-stat-card {
+  background: var(--slate-850);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+  padding: 22px 20px;
+}
+
+.info-stat-highlight {
+  background: rgba(255, 209, 0, 0.14);
+  border-color: var(--orange);
+}
+
+.info-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--orange);
+  margin-bottom: 6px;
+}
+
+.info-stat-card strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  margin-bottom: 4px;
+}
+
+.info-stat-card small {
+  color: var(--text-slate);
+  font-size: 0.84rem;
+}
+
+.info-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 18px;
+}
+
+.info-box {
+  background: var(--slate-850);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 4px solid var(--orange);
+  border-radius: var(--radius-md);
+  padding: 28px;
+}
+
+.info-box h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+}
+
+.info-list {
+  margin-top: 16px;
+  display: grid;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--text-slate);
+}
+
+.info-list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.info-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--orange);
+}
+
 /* ========== FOOTER ========== */
 .footer {
   background: var(--slate-950);
@@ -1181,6 +1263,8 @@ ul {
 
   .timeline-grid,
   .terms-grid,
+  .info-overview-grid,
+  .info-two-col,
   .footer-grid {
     grid-template-columns: 1fr;
   }
