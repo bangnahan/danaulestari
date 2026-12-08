@@ -9,11 +9,10 @@
     content="Danau Lestari Trail Run 2026: Event trail running penutup tahun persembahan Pemerintah Kota Pekanbaru & Dispora Kota Pekanbaru. Kategori 10KM Umum Putra & Putri, 27 Desember 2026."
   />
 
-  <!-- Google Fonts: Tall Condensed Trail Display + Clean Body -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,800;1,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
 
@@ -25,29 +24,28 @@
     <div class="container navbar-inner">
       <a href="#hero" class="brand" aria-label="Danau Lestari Trail Run Home">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <polygon points="20,2 38,36 2,36" fill="#F59E0B" />
-            <polygon points="20,12 31,33 9,33" fill="#09090B" />
+          <svg viewBox="0 0 36 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 25L12 6L19 17L24 9L34 25H2Z" stroke="#FF5A1F" stroke-width="2.6" stroke-linejoin="round" />
+            <path d="M9 25L16 14L22 25" fill="#FF5A1F" fill-opacity="0.25" />
           </svg>
         </span>
         <span class="brand-text">
-          <strong>DANAU LESTARI</strong>
+          <strong>Danau Lestari</strong>
           <small>TRAIL RUN 2026</small>
         </span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
         <a href="#kategori">Kategori 10K</a>
-        <a href="#tentang">Tentang</a>
         <a href="#fasilitas">Race Pack</a>
+        <a href="#tentang">Tentang</a>
         <a href="#jadwal">Jadwal</a>
-        <a href="#faq">FAQ</a>
         <a href="syarat-ketentuan.html">Syarat &amp; Ketentuan</a>
         <a
           href="https://jelatix.com"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn btn-amber btn-sm nav-cta-mobile"
+          class="btn btn-orange btn-sm nav-cta-mobile"
         >
           Daftar Sekarang →
         </a>
@@ -58,7 +56,7 @@
           href="https://jelatix.com"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn btn-amber btn-sm"
+          class="btn btn-orange btn-sm"
         >
           Daftar Sekarang →
         </a>
@@ -77,279 +75,309 @@
   </header>
 
   <main>
-    <!-- ========== SLICE 1: HERO (WARM AMBER / SUNSET TRAIL) ========== -->
-    <section class="slice slice-hero" id="hero">
-      <div class="slice-bg">
-        <img
-          src="assets/images/cartoon-hero.svg"
-          alt="Ilustrasi pelari trail Danau Lestari"
-          loading="eager"
-        />
-        <div class="slice-overlay overlay-amber"></div>
+    <!-- ========== HERO (DARK SLATE + BLAZE ORANGE WEDGE) ========== -->
+    <section class="hero" id="hero">
+      <div class="hero-orange-wedge" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="eyebrow-line">
+            <span>PEMKOT PEKANBARU • DISPORA</span>
+            <i></i>
+          </div>
+
+          <h1 class="hero-title">
+            Tutup Tahun<br />
+            Dengan Langkah<br />
+            <em>Berkesan.</em>
+          </h1>
+
+          <p class="hero-desc">
+            Event trail running penutup tahun di Danau Lestari. Merayakan akhir tahun lewat tantangan 10KM, persaudaraan 1.000 pelari, dan kepedulian terhadap alam.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="https://jelatix.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-orange btn-lg"
+            >
+              Daftar Sekarang →
+            </a>
+            <a href="#tentang" class="btn btn-outline-slate btn-lg">
+              Tentang Event
+            </a>
+          </div>
+
+          <div class="hero-mini-specs">
+            <div class="mini-spec">
+              <span class="spec-ic" aria-hidden="true">⛰️</span>
+              <span>10KM Trail<br /><small>Umum Putra / Putri</small></span>
+            </div>
+            <div class="mini-spec">
+              <span class="spec-ic" aria-hidden="true">🎟️</span>
+              <span>Rp 100.000<br /><small>Tiket Resmi</small></span>
+            </div>
+            <div class="mini-spec">
+              <span class="spec-ic" aria-hidden="true">📅</span>
+              <span>27 Des 2026<br /><small>Target 1.000 Pelari</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-visual-card">
+            <img
+              src="assets/images/cartoon-hero.svg"
+              alt="Ilustrasi pelari Danau Lestari Trail Run"
+              loading="eager"
+            />
+            <div class="hero-countdown-overlay" id="countdown" aria-label="Hitung mundur Race Day">
+              <div class="cd-pill"><strong id="cd-days">00</strong><span>HARI</span></div>
+              <div class="cd-pill"><strong id="cd-hours">00</strong><span>JAM</span></div>
+              <div class="cd-pill"><strong id="cd-minutes">00</strong><span>MNT</span></div>
+              <div class="cd-pill"><strong id="cd-seconds">00</strong><span>DTK</span></div>
+            </div>
+          </div>
+
+          <div class="hero-logos-bar" aria-label="Logo Penyelenggara dan Kolaborasi Resmi">
+            <img src="assets/logos/logo-pekanbaru.png" alt="Logo Pemerintah Kota Pekanbaru" />
+            <img src="assets/logos/logo-dispora.png" alt="Logo Dispora Kota Pekanbaru" />
+            <img src="assets/logos/logo-aman.jpg" alt="Logo AMAN" />
+            <img src="assets/logos/logo-kolaborasi.jpg" alt="Logo Kolaborasi Bangun Negeri" />
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="container hero-content">
-        <div class="hero-logos-bar" aria-label="Logo Penyelenggara dan Kolaborasi Resmi">
-          <img src="assets/logos/logo-pekanbaru.png" alt="Logo Pemerintah Kota Pekanbaru" />
-          <img src="assets/logos/logo-dispora.png" alt="Logo Dinas Pemuda dan Olahraga Kota Pekanbaru" />
-          <img src="assets/logos/logo-aman.jpg" alt="Logo AMAN - Administrasi Mudah Aman Nyaman" />
-          <img src="assets/logos/logo-kolaborasi.jpg" alt="Logo Kolaborasi Bangun Negeri" />
-        </div>
-
-        <div class="mission-kicker">
-          <span>PEMKOT PEKANBARU • DISPORA PEKANBARU</span>
-          <span class="dot">•</span>
-          <span>27 DESEMBER 2026</span>
-        </div>
-
-        <h1 class="hero-title">
-          DANAU LESTARI
-          <span>TRAIL RUN 2026</span>
-        </h1>
-
-        <p class="hero-lead">
-          Tutup Tahun Dengan Petualangan Yang Berkesan!
-        </p>
-
-        <p class="hero-tagline">
-          “Berlari Bersama, AMANkan Alam selamanya”
-        </p>
-
-        <div class="hero-metrics">
-          <div class="metric-item">
-            <strong>10KM</strong>
-            <span>UMUM PUTRA / PUTRI</span>
-          </div>
-          <div class="metric-item">
-            <strong>RP 100K</strong>
-            <span>HARGA TIKET</span>
-          </div>
-          <div class="metric-item">
-            <strong>1.000</strong>
-            <span>TARGET PESERTA</span>
-          </div>
-          <div class="metric-item">
-            <strong>27 DES</strong>
-            <span>RACE DAY 2026</span>
-          </div>
-        </div>
-
-        <div class="hero-cta-group">
+    <!-- ========== SECTION 2: SLANTED ACTIVITY CARDS (KATEGORI) ========== -->
+    <section class="section section-dark" id="kategori">
+      <div class="container activity-layout">
+        <div class="activity-intro reveal">
+          <span class="eyebrow-orange">PILIHAN KELAS</span>
+          <h2 class="section-heading">Kategori<br />10KM Trail</h2>
+          <p class="text-slate">
+            Tiket resmi <strong>Rp 100.000</strong> untuk kuota <strong>1.000 peserta</strong>.
+          </p>
           <a
             href="https://jelatix.com"
             target="_blank"
             rel="noopener noreferrer"
-            class="btn btn-amber btn-lg"
+            class="circle-arrow-btn"
+            aria-label="Daftar Sekarang"
           >
-            Daftar Sekarang →
-          </a>
-          <a href="#kategori" class="btn btn-outline-white btn-lg">
-            Detail Kategori 10K
+            →
           </a>
         </div>
 
-        <div class="countdown-bar" id="countdown" aria-label="Hitung mundur Race Day">
-          <div class="cd-unit"><strong id="cd-days">00</strong><span>HARI</span></div>
-          <div class="cd-unit"><strong id="cd-hours">00</strong><span>JAM</span></div>
-          <div class="cd-unit"><strong id="cd-minutes">00</strong><span>MENIT</span></div>
-          <div class="cd-unit"><strong id="cd-seconds">00</strong><span>DETIK</span></div>
+        <div class="slanted-cards-grid reveal">
+          <a href="https://jelatix.com" target="_blank" rel="noopener noreferrer" class="slanted-card">
+            <img src="assets/images/cartoon-hero.svg" alt="10KM Umum Putra" loading="lazy" />
+            <div class="slanted-overlay"></div>
+            <div class="slanted-label">
+              <span>10KM Putra</span>
+              <i>→</i>
+            </div>
+          </a>
+
+          <a href="https://jelatix.com" target="_blank" rel="noopener noreferrer" class="slanted-card">
+            <img src="assets/images/cartoon-trail.svg" alt="10KM Umum Putri" loading="lazy" />
+            <div class="slanted-overlay"></div>
+            <div class="slanted-label">
+              <span>10KM Putri</span>
+              <i>→</i>
+            </div>
+          </a>
+
+          <a href="#fasilitas" class="slanted-card">
+            <img src="assets/images/cartoon-hero.svg" alt="Race Pack Lengkap" loading="lazy" />
+            <div class="slanted-overlay"></div>
+            <div class="slanted-label">
+              <span>Race Pack</span>
+              <i>→</i>
+            </div>
+          </a>
+
+          <a href="#jadwal" class="slanted-card">
+            <img src="assets/images/cartoon-trail.svg" alt="Jadwal Event" loading="lazy" />
+            <div class="slanted-overlay"></div>
+            <div class="slanted-label">
+              <span>Jadwal</span>
+              <i>→</i>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ========== SLICE 2: KATEGORI 10KM (DEEP LAKE TEAL) ========== -->
-    <section class="slice slice-teal" id="kategori">
-      <div class="container slice-inner">
-        <div class="slice-header reveal">
-          <span class="slice-date">RACE DAY • 27 DESEMBER 2026</span>
-          <h2 class="slice-title">KATEGORI PERLOMBAAN 10KM</h2>
-          <p class="slice-sub">
-            Kelas utama <strong>10KM Trail Run</strong> terbuka untuk <strong>1.000 peserta</strong> dengan tiket resmi <strong>Rp 100.000</strong>.
+    <!-- ========== SECTION 3: RACE PACK & FASILITAS (ORANGE WEDGE + 4 ICONS) ========== -->
+    <section class="section section-charcoal" id="fasilitas">
+      <div class="container tech-split reveal">
+        <div class="tech-visual">
+          <div class="tech-orange-wedge" aria-hidden="true"></div>
+          <img
+            src="assets/images/cartoon-trail.svg"
+            alt="Ilustrasi Perlengkapan Lomba 10KM"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="tech-content">
+          <div class="eyebrow-line">
+            <span>INCLUDED IN RP 100.000</span>
+            <i></i>
+          </div>
+          <h2 class="section-heading">
+            Fasilitas Lengkap<br />
+            Yang Dapat Diandalkan<br />
+            <em>Di Setiap Kilometer.</em>
+          </h2>
+
+          <div class="tech-icons-grid">
+            <div class="tech-icon-item">
+              <span class="ti-sym" aria-hidden="true">👕</span>
+              <strong>Jersey Resmi</strong>
+              <small>Edisi spesial 2026</small>
+            </div>
+            <div class="tech-icon-item">
+              <span class="ti-sym" aria-hidden="true">🏅</span>
+              <strong>Medali Finisher</strong>
+              <small>Untuk penakluk 10KM</small>
+            </div>
+            <div class="tech-icon-item">
+              <span class="ti-sym" aria-hidden="true">⏱️</span>
+              <strong>BIB &amp; Timing</strong>
+              <small>Pencatatan waktu resmi</small>
+            </div>
+            <div class="tech-icon-item">
+              <span class="ti-sym" aria-hidden="true">💧</span>
+              <strong>Water Station</strong>
+              <small>Hidrasi &amp; tim medis</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 4: DIAGONAL SPLIT (TENTANG & SUSTAINABILITY) ========== -->
+    <section class="split-commitment" id="tentang">
+      <div class="split-left">
+        <img
+          src="assets/images/cartoon-hero.svg"
+          alt="Ilustrasi jalur alam Danau Lestari"
+          loading="lazy"
+        />
+        <div class="split-left-overlay"></div>
+        <div class="split-left-content reveal">
+          <h2>BERLARI BERSAMA.<br />AMANKAN ALAM.</h2>
+          <p>
+            Danau Lestari Trail Run mengajak 1.000 pelari menutup tahun 2026 dengan petualangan, persaudaraan, dan kepedulian lingkungan.
           </p>
+          <a href="syarat-ketentuan.html" class="btn btn-outline-slate btn-sm">
+            Baca Syarat &amp; Ketentuan →
+          </a>
+        </div>
+      </div>
+
+      <div class="split-right reveal">
+        <span class="eyebrow-dark">PEMKOT PEKANBARU • DISPORA PEKANBARU</span>
+        <h2 class="heading-dark">
+          Komitmen Kami<br />Untuk Alam Lestari
+        </h2>
+        <p class="desc-dark">
+          <strong>DANAU LESTARI TRAIL RUN</strong> bukan sekadar berlari, tetapi tentang menaklukkan tantangan, menikmati pesona alam, mempererat persaudaraan, dan menumbuhkan kepedulian terhadap lingkungan melalui tagline <strong>“Berlari Bersama, AMANkan Alam selamanya”</strong>.
+        </p>
+
+        <div class="sustain-icons">
+          <div class="sus-item">
+            <span>🌿</span>
+            <strong>Jaga Kebersihan<br />Jalur</strong>
+          </div>
+          <div class="sus-item">
+            <span>🤝</span>
+            <strong>1.000 Pelari<br />Bersaudara</strong>
+          </div>
+          <div class="sus-item">
+            <span>🏞️</span>
+            <strong>Danau Lestari<br />Pekanbaru</strong>
+          </div>
         </div>
 
-        <div class="mission-cards-grid reveal">
-          <article class="mission-card">
-            <div class="mission-card-code">10K • PUTRA</div>
-            <h3>10KM UMUM PUTRA</h3>
-            <p>Kategori kompetitif &amp; petualangan untuk peserta putra umum di jalur Danau Lestari.</p>
-            <div class="mission-card-foot">
-              <span class="price-tag">RP 100.000</span>
-              <a href="https://jelatix.com" target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">
-                Daftar →
-              </a>
-            </div>
-          </article>
-
-          <article class="mission-card">
-            <div class="mission-card-code">10K • PUTRI</div>
-            <h3>10KM UMUM PUTRI</h3>
-            <p>Kategori kompetitif &amp; petualangan untuk peserta putri umum di jalur Danau Lestari.</p>
-            <div class="mission-card-foot">
-              <span class="price-tag">RP 100.000</span>
-              <a href="https://jelatix.com" target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">
-                Daftar →
-              </a>
-            </div>
-          </article>
-
-          <article class="mission-card">
-            <div class="mission-card-code">ALL-IN • RPC</div>
-            <h3>PAKET LENGKAP 10K</h3>
-            <p>Jersey resmi, Medali Finisher, BIB Timing System, Water Station, dan akses Race Day.</p>
-            <div class="mission-card-foot">
-              <span class="price-tag">RP 100.000</span>
-              <a href="https://jelatix.com" target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">
-                Beli Tiket →
-              </a>
-            </div>
-          </article>
+        <div class="split-logos-row" aria-label="Penyelenggara dan Mitra Resmi">
+          <img src="assets/logos/logo-pekanbaru.png" alt="Pemerintah Kota Pekanbaru" />
+          <img src="assets/logos/logo-dispora.png" alt="Dispora Pekanbaru" />
+          <img src="assets/logos/logo-aman.jpg" alt="AMAN" />
+          <img src="assets/logos/logo-kolaborasi.jpg" alt="Kolaborasi Bangun Negeri" />
         </div>
       </div>
     </section>
 
-    <!-- ========== SLICE 3: TENTANG & PIMPINAN (ALPINE SLATE LIGHT) ========== -->
-    <section class="slice slice-slate" id="tentang">
-      <div class="container slice-inner">
-        <div class="about-split reveal">
-          <div class="about-copy">
-            <span class="slice-date text-slate-accent">PEMKOT PEKANBARU • DISPORA KOTA PEKANBARU</span>
-            <h2 class="slice-title text-dark">BUKAN SEKADAR BERLARI</h2>
-            <p>
-              <strong>DANAU LESTARI TRAIL RUN</strong> hadir sebagai event trail running penutup tahun yang mengajak para pecinta lari untuk merayakan akhir tahun melalui tantangan, petualangan, dan keindahan alam.
+    <!-- ========== SECTION 5: PIMPINAN & JADWAL ========== -->
+    <section class="section section-dark" id="jadwal">
+      <div class="container">
+        <div class="leaders-band reveal">
+          <div class="leaders-copy">
+            <span class="eyebrow-orange">DUKUNGAN PENUH</span>
+            <h2 class="section-heading">Bersama Pimpinan<br />Kota Pekanbaru</h2>
+            <p class="text-slate">
+              Persembahan Pemerintah Kota Pekanbaru melalui Dinas Pemuda dan Olahraga Kota Pekanbaru untuk masyarakat.
             </p>
-            <p>
-              Bukan sekadar berlari, tetapi tentang menaklukkan tantangan, menikmati pesona alam, mempererat persaudaraan, dan menumbuhkan kepedulian terhadap lingkungan.
-            </p>
-            <p>
-              Mengambil tagline <strong>“Berlari Bersama, AMANkan Alam selamanya”</strong>, Pemerintah Kota Pekanbaru melalui Dinas Pemuda dan Olahraga Kota Pekanbaru mengajak seluruh masyarakat menutup tahun dengan langkah penuh semangat dan cerita yang tak terlupakan!
-            </p>
-
-            <div class="about-logos-row" aria-label="Penyelenggara dan Mitra Resmi">
-              <div class="logo-chip"><img src="assets/logos/logo-pekanbaru.png" alt="Pemerintah Kota Pekanbaru" /></div>
-              <div class="logo-chip"><img src="assets/logos/logo-dispora.png" alt="Dispora Kota Pekanbaru" /></div>
-              <div class="logo-chip"><img src="assets/logos/logo-aman.jpg" alt="AMAN" /></div>
-              <div class="logo-chip"><img src="assets/logos/logo-kolaborasi.jpg" alt="Kolaborasi Bangun Negeri" /></div>
-            </div>
           </div>
-
-          <div class="about-visual">
-            <img
-              src="assets/images/cartoon-trail.svg"
-              alt="Ilustrasi jalur trail Danau Lestari"
-              loading="lazy"
-            />
-          </div>
-        </div>
-
-        <!-- Pimpinan Kota Pekanbaru -->
-        <div class="leaders-block reveal">
-          <div class="leaders-head">
-            <span class="slice-date text-slate-accent">DUKUNGAN PENUH PEMERINTAH KOTA PEKANBARU</span>
-            <h3 class="leaders-heading">BERSAMA PIMPINAN KOTA PEKANBARU</h3>
-          </div>
-          <div class="leaders-grid">
-            <figure class="leader-frame">
-              <img
-                src="assets/images/walikota.webp"
-                alt="H. Agung Nugroho, SE., MM - Wali Kota Pekanbaru"
-                loading="lazy"
-              />
+          <div class="leaders-cards">
+            <figure class="leader-dark-card">
+              <img src="assets/images/walikota.webp" alt="H. Agung Nugroho, SE., MM - Wali Kota Pekanbaru" loading="lazy" />
             </figure>
-            <figure class="leader-frame">
-              <img
-                src="assets/images/wakil-walikota.webp"
-                alt="H. Markarius Anwar, ST., M.Arch - Wakil Wali Kota Pekanbaru"
-                loading="lazy"
-              />
+            <figure class="leader-dark-card">
+              <img src="assets/images/wakil-walikota.webp" alt="H. Markarius Anwar, ST., M.Arch - Wakil Wali Kota Pekanbaru" loading="lazy" />
             </figure>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ========== SLICE 4: FASILITAS & RACE PACK (TERRACOTTA CANYON) ========== -->
-    <section class="slice slice-canyon" id="fasilitas">
-      <div class="container slice-inner">
-        <div class="slice-header reveal">
-          <span class="slice-date">INCLUDED IN RP 100.000 TICKET</span>
-          <h2 class="slice-title">FASILITAS &amp; RACE PACK</h2>
-        </div>
+        <div class="schedule-block reveal" id="eventTimeline">
+          <div class="eyebrow-line">
+            <span>ROAD TO RACE DAY</span>
+            <i></i>
+          </div>
+          <h2 class="section-heading">Jadwal Penting <em>Desember 2026</em></h2>
 
-        <div class="perks-strip reveal">
-          <div class="perk-tile">
-            <span class="perk-num">01</span>
-            <h3>JERSEY RESMI</h3>
-            <p>Jersey lari edisi spesial Danau Lestari Trail Run 2026.</p>
-          </div>
-          <div class="perk-tile">
-            <span class="perk-num">02</span>
-            <h3>MEDALI FINISHER</h3>
-            <p>Medali eksklusif bagi penakluk rute 10KM.</p>
-          </div>
-          <div class="perk-tile">
-            <span class="perk-num">03</span>
-            <h3>BIB &amp; TIMING</h3>
-            <p>Nomor dada resmi dengan sistem pencatatan waktu.</p>
-          </div>
-          <div class="perk-tile">
-            <span class="perk-num">04</span>
-            <h3>WATER STATION</h3>
-            <p>Titik hidrasi, refreshment, dan dukungan tim medis.</p>
-          </div>
-          <div class="perk-tile">
-            <span class="perk-num">05</span>
-            <h3>TREK 10KM ALAMI</h3>
-            <p>Jalur bersih, bertanda jelas, dan panorama danau.</p>
+          <div class="timeline-grid">
+            <article class="tl-card" data-date="2026-12-10">
+              <span>10 Des 2026</span>
+              <h3>Launching Event</h3>
+              <p>Peluncuran resmi event kepada publik.</p>
+            </article>
+            <article class="tl-card" data-date="2026-12-11">
+              <span>11 Des 2026</span>
+              <h3>Open Registrasi</h3>
+              <p>Pendaftaran 10KM dibuka secara online.</p>
+            </article>
+            <article class="tl-card" data-date="2026-12-20">
+              <span>20 Des 2026</span>
+              <h3>Tutup Pendaftaran</h3>
+              <p>Batas akhir (atau saat kuota 1.000 penuh).</p>
+            </article>
+            <article class="tl-card" data-date="2026-12-26">
+              <span>26 Des 2026</span>
+              <h3>Race Pack Collection</h3>
+              <p>Pengambilan Jersey, BIB, &amp; perlengkapan.</p>
+            </article>
+            <article class="tl-card tl-card-orange" data-date="2026-12-27">
+              <span>27 Des 2026</span>
+              <h3>Race Day 10KM</h3>
+              <p>Hari pelaksanaan lomba di Danau Lestari!</p>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== SLICE 5: JADWAL PENTING (MEADOW FOREST GREEN) ========== -->
-    <section class="slice slice-forest" id="jadwal">
-      <div class="container slice-inner">
-        <div class="slice-header reveal">
-          <span class="slice-date">DESEMBER 2026</span>
-          <h2 class="slice-title">JADWAL MENUJU RACE DAY</h2>
-        </div>
-
-        <div class="timeline-row reveal" id="eventTimeline">
-          <article class="tl-box" data-date="2026-12-10">
-            <span class="tl-date">10 DES 2026</span>
-            <h3>LAUNCHING EVENT</h3>
-            <p>Pengumuman resmi Danau Lestari Trail Run 2026.</p>
-          </article>
-          <article class="tl-box" data-date="2026-12-11">
-            <span class="tl-date">11 DES 2026</span>
-            <h3>OPEN REGISTRASI</h3>
-            <p>Pendaftaran kategori 10KM resmi dibuka secara online.</p>
-          </article>
-          <article class="tl-box" data-date="2026-12-20">
-            <span class="tl-date">20 DES 2026</span>
-            <h3>TUTUP PENDAFTARAN</h3>
-            <p>Batas akhir pendaftaran (atau saat kuota 1.000 penuh).</p>
-          </article>
-          <article class="tl-box" data-date="2026-12-26">
-            <span class="tl-date">26 DES 2026</span>
-            <h3>RACE PACK COLLECTION</h3>
-            <p>Pengambilan Jersey, BIB, dan perlengkapan lomba.</p>
-          </article>
-          <article class="tl-box tl-box-hero" data-date="2026-12-27">
-            <span class="tl-date">27 DES 2026</span>
-            <h3>RACE DAY 10KM</h3>
-            <p>Tutup tahun bersama 1.000 pelari di Danau Lestari!</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== SLICE 6: FAQ (OBSIDIAN DARK) ========== -->
-    <section class="slice slice-obsidian" id="faq">
-      <div class="container slice-inner faq-container">
-        <div class="slice-header reveal">
-          <span class="slice-date">INFORMASI PESERTA</span>
-          <h2 class="slice-title">PERTANYAAN UMUM (FAQ)</h2>
+    <!-- ========== SECTION 6: FAQ ========== -->
+    <section class="section section-charcoal" id="faq">
+      <div class="container faq-container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow-orange">TANYA JAWAB</span>
+          <h2 class="section-heading">Pertanyaan Umum</h2>
         </div>
 
         <div class="faq-list reveal" id="faqList">
@@ -360,7 +388,7 @@
             </button>
             <div class="faq-answer">
               <p>
-                Klik tombol <strong>“Daftar Sekarang”</strong> di website ini untuk menuju portal pendaftaran resmi, pilih kategori 10KM Umum Putra atau Putri, isi data diri, dan selesaikan pembayaran tiket.
+                Klik tombol <strong>“Daftar Sekarang”</strong> di website ini untuk langsung menuju portal pendaftaran resmi, pilih kategori 10KM Umum Putra atau Putri, dan selesaikan pembayaran tiket.
               </p>
             </div>
           </div>
@@ -372,31 +400,31 @@
             </button>
             <div class="faq-answer">
               <p>
-                Kelas <strong>10KM Trail Run</strong> dengan kategori <strong>Umum Putra</strong> dan <strong>Umum Putri</strong>, harga tiket <strong>Rp 100.000</strong> per peserta (target kuota 1.000 orang).
+                Kelas <strong>10KM Trail Run</strong> untuk kategori <strong>Umum Putra</strong> dan <strong>Umum Putri</strong> dengan harga tiket <strong>Rp 100.000</strong> per peserta (target kuota 1.000 orang).
               </p>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question" aria-expanded="false">
-              <span>Kapan pendaftaran dibuka dan ditutup?</span>
+              <span>Kapan jadwal buka &amp; tutup pendaftaran serta Race Day?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer">
               <p>
-                Dibuka mulai <strong>11 Desember 2026</strong> dan ditutup pada <strong>20 Desember 2026</strong> (atau lebih awal bila kuota 1.000 peserta sudah terpenuhi).
+                Pendaftaran dibuka <strong>11 Desember 2026</strong> dan ditutup <strong>20 Desember 2026</strong>. Race Pack Collection pada <strong>26 Desember 2026</strong>, dan Race Day pada <strong>27 Desember 2026</strong>.
               </p>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question" aria-expanded="false">
-              <span>Kapan pengambilan Race Pack (RPC) dan pelaksanaan Race Day?</span>
+              <span>Di mana saya bisa membaca aturan lengkap perlombaan?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer">
               <p>
-                Race Pack Collection pada <strong>26 Desember 2026</strong>, dan Race Day pada <strong>Minggu, 27 Desember 2026</strong> di Danau Lestari, Pekanbaru.
+                Anda dapat membaca regulasi lengkap di halaman <a href="syarat-ketentuan.html" class="inline-orange-link">Syarat &amp; Ketentuan Lomba</a>.
               </p>
             </div>
           </div>
@@ -409,33 +437,51 @@
   <footer class="footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <strong class="footer-logo-title">DANAU LESTARI TRAIL RUN 2026</strong>
-        <p>
-          Event trail running penutup tahun persembahan Pemerintah Kota Pekanbaru melalui Dinas Pemuda dan Olahraga Kota Pekanbaru.
+        <a href="#hero" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 25L12 6L19 17L24 9L34 25H2Z" stroke="#FF5A1F" stroke-width="2.6" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Danau Lestari</strong>
+            <small>TRAIL RUN 2026</small>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Event trail running penutup tahun persembahan Pemerintah Kota Pekanbaru &amp; Dispora Kota Pekanbaru.
         </p>
         <p class="footer-tagline">“Berlari Bersama, AMANkan Alam selamanya”</p>
       </div>
 
       <div class="footer-col">
-        <h4>NAVIGASI</h4>
+        <h4>Event</h4>
         <ul>
           <li><a href="#kategori">Kategori 10KM</a></li>
+          <li><a href="#fasilitas">Race Pack &amp; Fasilitas</a></li>
           <li><a href="#tentang">Tentang Event</a></li>
-          <li><a href="#fasilitas">Race Pack</a></li>
           <li><a href="#jadwal">Jadwal Penting</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="syarat-ketentuan.html">Syarat &amp; Ketentuan</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>PENDAFTARAN</h4>
-        <p class="footer-cta-copy">Amankan slot 10KM kamu sekarang sebelum kuota 1.000 peserta terpenuhi.</p>
+        <h4>Informasi</h4>
+        <ul>
+          <li><a href="syarat-ketentuan.html">Syarat &amp; Ketentuan</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li>Tiket: Rp 100.000</li>
+          <li>Race Day: 27 Des 2026</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Amankan Slot</h4>
+        <p class="footer-cta-copy">Jangan lewatkan petualangan 10KM penutup tahun bersama 1.000 pelari.</p>
         <a
           href="https://jelatix.com"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn btn-amber btn-sm"
+          class="btn btn-orange btn-sm"
         >
           Daftar Sekarang →
         </a>
