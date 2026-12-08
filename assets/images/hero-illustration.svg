@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="45%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="82%" cy="22%" r="40%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lakeGrad" x1="550" y1="360" x2="1200" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="ribGold" x1="0" y1="680" x2="1200" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+    <linearGradient id="ribGreen" x1="0" y1="450" x2="1200" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="ribPink" x1="50" y1="560" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Sun Glow -->
+  <rect width="1200" height="720" fill="url(#skyGrad)"/>
+  <circle cx="960" cy="170" r="280" fill="url(#sunGlow)"/>
+  <circle cx="960" cy="170" r="64" fill="#FEF9C3" opacity="0.9"/>
+
+  <!-- Stylized Hills & Lake -->
+  <path d="M0 390 Q240 280 500 370 T980 330 L1200 310 L1200 720 L0 720 Z" fill="#1E3A8A" opacity="0.55"/>
+  <path d="M360 440 Q680 350 1200 380 L1200 720 L360 720 Z" fill="url(#lakeGrad)" opacity="0.72"/>
+  <path d="M0 460 Q280 360 560 450 T1200 440 L1200 720 L0 720 Z" fill="#064E3B" opacity="0.75"/>
+
+  <!-- Flowing Dynamic Ribbons -->
+  <path d="M-60 480 C240 310 560 430 1240 120 L1240 190 C580 490 260 365 -60 560 Z" fill="url(#ribGreen)" opacity="0.88"/>
+  <path d="M-60 660 C260 460 620 530 1240 190 L1240 280 C660 600 300 540 -60 740 Z" fill="url(#ribGold)"/>
+  <path d="M-40 590 C280 430 580 460 1020 260 C620 490 300 475 -40 640 Z" fill="url(#ribPink)" opacity="0.78"/>
+
+  <!-- Stylized Runner 1 (Foreground Hero Runner) -->
+  <g transform="translate(320, 290) rotate(-6)">
+    <!-- Head -->
+    <circle cx="88" cy="24" r="22" fill="#FDBA74"/>
+    <path d="M70 18 C75 2 105 2 110 20 C100 12 80 12 70 18 Z" fill="#0F172A"/>
+    <!-- Torso -->
+    <path d="M62 52 L112 50 L102 128 L52 122 Z" fill="#A3E635"/>
+    <path d="M72 52 L102 50 L96 125 L66 123 Z" fill="#3B82F6" opacity="0.9"/>
+    <!-- Arms -->
+    <path d="M64 58 L20 92 L36 108 L74 78 Z" fill="#FDBA74"/>
+    <path d="M108 56 L160 42 L166 58 L114 76 Z" fill="#FDBA74"/>
+    <!-- Shorts & Legs -->
+    <path d="M52 122 L102 126 L112 165 L46 160 Z" fill="#1E3A8A"/>
+    <path d="M52 158 L14 238 L36 248 L74 166 Z" fill="#FDBA74"/>
+    <path d="M96 160 L146 218 L128 232 L78 168 Z" fill="#FDBA74"/>
+    <!-- Shoes -->
+    <ellipse cx="22" cy="246" rx="22" ry="10" fill="#38BDF8"/>
+    <ellipse cx="142" cy="228" rx="22" ry="10" fill="#FDE047"/>
+  </g>
+
+  <!-- Stylized Runner 2 (Midground) -->
+  <g transform="translate(170, 225) scale(0.76) rotate(-8)">
+    <circle cx="88" cy="24" r="22" fill="#FED7AA"/>
+    <path d="M66 16 C70 -2 108 0 112 18 L136 28 L110 34 Z" fill="#312E81"/>
+    <path d="M62 52 L112 50 L100 126 L54 122 Z" fill="#EC4899"/>
+    <path d="M64 58 L24 90 L38 104 L74 78 Z" fill="#FED7AA"/>
+    <path d="M108 56 L154 38 L160 54 L114 74 Z" fill="#FED7AA"/>
+    <path d="M54 122 L100 126 L108 162 L48 158 Z" fill="#7C3AED"/>
+    <path d="M54 156 L18 232 L38 242 L74 164 Z" fill="#FED7AA"/>
+    <path d="M94 158 L140 214 L124 228 L76 166 Z" fill="#FED7AA"/>
+    <ellipse cx="26" cy="240" rx="20" ry="9" fill="#FFFFFF"/>
+    <ellipse cx="136" cy="224" rx="20" ry="9" fill="#34D399"/>
+  </g>
+
+  <!-- Stylized Runner 3 (Distance) -->
+  <g transform="translate(560, 195) scale(0.58) rotate(-5)">
+    <circle cx="88" cy="24" r="22" fill="#FDBA74"/>
+    <path d="M62 52 L112 50 L100 126 L54 122 Z" fill="#38BDF8"/>
+    <path d="M54 122 L100 126 L108 162 L48 158 Z" fill="#0F172A"/>
+    <path d="M54 156 L18 232 L38 242 L74 164 Z" fill="#FDBA74"/>
+    <path d="M94 158 L140 214 L124 228 L76 166 Z" fill="#FDBA74"/>
+  </g>
+
+  <!-- Sparkle / Motion Accents -->
+  <circle cx="480" cy="140" r="6" fill="#FDE047"/>
+  <circle cx="740" cy="110" r="8" fill="#34D399"/>
+  <circle cx="860" cy="260" r="5" fill="#FFFFFF"/>
+  <path d="M140 160 L165 148 L156 172 Z" fill="#38BDF8" opacity="0.8"/>
+</svg>

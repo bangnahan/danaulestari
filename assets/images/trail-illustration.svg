@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="900" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+    <linearGradient id="ribA" x1="0" y1="600" x2="900" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="ribB" x1="0" y1="640" x2="900" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="660" rx="28" fill="url(#bg2)"/>
+
+  <!-- Stylized Sun & Lake Horizon -->
+  <circle cx="710" cy="145" r="72" fill="#FDE047" opacity="0.85"/>
+  <path d="M0 360 Q220 260 460 340 T900 300 L900 660 L0 660 Z" fill="#6EE7B7" opacity="0.55"/>
+  <path d="M0 440 Q320 350 620 430 T900 400 L900 660 L0 660 Z" fill="#38BDF8" opacity="0.45"/>
+
+  <!-- Sweeping Energy Ribbons -->
+  <path d="M-30 520 C220 360 520 460 940 160 L940 230 C540 510 240 420 -30 590 Z" fill="url(#ribA)" opacity="0.82"/>
+  <path d="M-30 600 C250 450 560 520 940 260 L940 320 C580 570 260 505 -30 650 Z" fill="url(#ribB)" opacity="0.9"/>
+
+  <!-- Stylized Trees -->
+  <g opacity="0.85">
+    <circle cx="110" cy="340" r="46" fill="#10B981"/>
+    <circle cx="145" cy="360" r="34" fill="#059669"/>
+    <rect x="108" y="370" width="12" height="58" rx="4" fill="#064E3B"/>
+    <circle cx="780" cy="310" r="52" fill="#34D399"/>
+    <rect x="774" y="346" width="12" height="62" rx="4" fill="#065F46"/>
+  </g>
+
+  <!-- Stylized Trail Runners Pair -->
+  <g transform="translate(260, 215) rotate(-5)">
+    <circle cx="76" cy="26" r="22" fill="#FDBA74"/>
+    <path d="M56 18 C62 2 96 4 100 22 Z" fill="#1E293B"/>
+    <path d="M52 54 L100 52 L92 132 L46 128 Z" fill="#3B82F6"/>
+    <path d="M46 128 L92 132 L100 168 L42 164 Z" fill="#1E1B4B"/>
+    <path d="M48 164 L16 242 L36 250 L68 172 Z" fill="#FDBA74"/>
+    <path d="M88 166 L132 222 L114 236 L70 174 Z" fill="#FDBA74"/>
+    <ellipse cx="24" cy="248" rx="20" ry="9" fill="#F59E0B"/>
+    <ellipse cx="128" cy="230" rx="20" ry="9" fill="#38BDF8"/>
+  </g>
+
+  <g transform="translate(455, 195) scale(0.88) rotate(-4)">
+    <circle cx="76" cy="26" r="22" fill="#FED7AA"/>
+    <path d="M54 18 C60 0 98 2 102 20 L124 30 L96 36 Z" fill="#7C3AED"/>
+    <path d="M52 54 L100 52 L92 132 L46 128 Z" fill="#10B981"/>
+    <path d="M46 128 L92 132 L100 168 L42 164 Z" fill="#0F172A"/>
+    <path d="M48 164 L16 242 L36 250 L68 172 Z" fill="#FED7AA"/>
+    <path d="M88 166 L132 222 L114 236 L70 174 Z" fill="#FED7AA"/>
+    <ellipse cx="24" cy="248" rx="20" ry="9" fill="#FFFFFF"/>
+    <ellipse cx="128" cy="230" rx="20" ry="9" fill="#FDE047"/>
+  </g>
+</svg>
