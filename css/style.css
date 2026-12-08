@@ -925,6 +925,39 @@ ul {
   font-size: 0.92rem;
 }
 
+/* ========== SECURITY / ANTI-FRAUD NOTICE ========== */
+.security-notice {
+  margin-top: 28px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: rgba(255, 209, 0, 0.12);
+  border: 1px solid rgba(255, 209, 0, 0.45);
+  border-left: 5px solid var(--orange);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+}
+
+.security-icon {
+  font-size: 1.6rem;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+.security-body strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--orange);
+  margin-bottom: 4px;
+}
+
+.security-body p {
+  font-size: 0.9rem;
+  color: var(--text-slate);
+  line-height: 1.6;
+}
+
 /* ========== INFORMASI LOMBA PAGE ========== */
 .info-overview-grid {
   display: grid;
