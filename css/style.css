@@ -673,6 +673,60 @@ ul {
   object-fit: contain;
 }
 
+/* ========== LEADERS SHOWCASE ========== */
+.leaders-section {
+  margin-top: 56px;
+  text-align: center;
+}
+
+.leaders-header {
+  margin-bottom: 26px;
+}
+
+.leaders-title {
+  font-family: var(--font-comic);
+  font-size: clamp(1.6rem, 3.2vw, 2.35rem);
+  letter-spacing: 0.03em;
+  color: var(--orange);
+  -webkit-text-stroke: 1.8px var(--ink);
+  text-shadow: 3px 3px 0 var(--ink);
+  margin-top: 10px;
+}
+
+.leaders-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 340px));
+  justify-content: center;
+  gap: 24px;
+}
+
+.leader-card {
+  border: var(--border-comic);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-comic);
+  padding: 16px 16px 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.leader-card:hover {
+  transform: translateY(-4px);
+}
+
+.leader-card-sky {
+  background: linear-gradient(180deg, #e0f2fe 0%, #bae6fd 100%);
+}
+
+.leader-card-yellow {
+  background: linear-gradient(180deg, #fef9c3 0%, #fde047 100%);
+}
+
+.leader-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* ========== SCHEDULE ========== */
 .schedule-grid {
   display: grid;
@@ -939,7 +993,8 @@ ul {
   }
 
   .comic-cards-grid,
-  .footer-grid {
+  .footer-grid,
+  .leaders-grid {
     grid-template-columns: 1fr;
   }
 
