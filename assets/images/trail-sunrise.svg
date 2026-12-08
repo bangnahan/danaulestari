@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" fill="none">
+  <defs>
+    <linearGradient id="skyFresh" x1="0" y1="0" x2="900" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+    <linearGradient id="ribBlue" x1="0" y1="590" x2="900" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2A6F"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="ribGold" x1="0" y1="630" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD100"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="650" rx="24" fill="url(#skyFresh)"/>
+  <circle cx="720" cy="140" r="68" fill="#FFD100" opacity="0.9"/>
+
+  <path d="M0 370 Q240 270 480 350 T900 310 L900 650 L0 650 Z" fill="#6EE7B7" opacity="0.6"/>
+  <path d="M0 445 Q340 360 650 435 T900 405 L900 650 L0 650 Z" fill="#38BDF8" opacity="0.48"/>
+
+  <path d="M-30 530 C230 370 540 460 940 165 L940 235 C560 510 250 430 -30 595 Z" fill="url(#ribBlue)" opacity="0.86"/>
+  <path d="M-30 605 C260 455 570 520 940 265 L940 325 C590 570 270 510 -30 650 Z" fill="url(#ribGold)"/>
+
+  <g transform="translate(260, 220) rotate(-5)">
+    <circle cx="76" cy="26" r="22" fill="#FDBA74"/>
+    <path d="M56 18 C62 2 96 4 100 22 Z" fill="#0B2A6F"/>
+    <path d="M52 54 L100 52 L92 132 L46 128 Z" fill="#FFD100"/>
+    <path d="M46 128 L92 132 L100 168 L42 164 Z" fill="#0B2A6F"/>
+    <path d="M48 164 L16 242 L36 250 L68 172 Z" fill="#FDBA74"/>
+    <path d="M88 166 L132 222 L114 236 L70 174 Z" fill="#FDBA74"/>
+    <ellipse cx="24" cy="248" rx="20" ry="9" fill="#0284C7"/>
+    <ellipse cx="128" cy="230" rx="20" ry="9" fill="#FFFFFF"/>
+  </g>
+
+  <g transform="translate(460, 200) scale(0.88) rotate(-4)">
+    <circle cx="76" cy="26" r="22" fill="#FED7AA"/>
+    <path d="M54 18 C60 0 98 2 102 20 L124 30 L96 36 Z" fill="#0284C7"/>
+    <path d="M52 54 L100 52 L92 132 L46 128 Z" fill="#10B981"/>
+    <path d="M46 128 L92 132 L100 168 L42 164 Z" fill="#0B2A6F"/>
+    <path d="M48 164 L16 242 L36 250 L68 172 Z" fill="#FED7AA"/>
+    <path d="M88 166 L132 222 L114 236 L70 174 Z" fill="#FED7AA"/>
+    <ellipse cx="24" cy="248" rx="20" ry="9" fill="#FFD100"/>
+    <ellipse cx="128" cy="230" rx="20" ry="9" fill="#FFFFFF"/>
+  </g>
+</svg>

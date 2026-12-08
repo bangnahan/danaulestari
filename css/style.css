@@ -3,20 +3,20 @@
    ========================================================================== */
 
 :root {
-  --slate-950: #0b1114;
-  --slate-900: #0f171a;
-  --slate-850: #162125;
-  --slate-800: #1d2b30;
-  --slate-700: #2b3e45;
+  --slate-950: #06173d;
+  --slate-900: #0b2a6f;
+  --slate-850: #0f3688;
+  --slate-800: #1644a3;
+  --slate-700: #1e54bd;
 
-  --orange: #ff5a1f;
-  --orange-hover: #ff7340;
+  --orange: #ffd100;
+  --orange-hover: #fde047;
   --white: #ffffff;
-  --offwhite: #f4f6f5;
+  --offwhite: #f0f9ff;
   --text-light: #ffffff;
-  --text-slate: #a8b7bd;
-  --text-dark: #0f171a;
-  --text-muted-dark: #475569;
+  --text-slate: #dbeafe;
+  --text-dark: #06173d;
+  --text-muted-dark: #334155;
 
   --radius-sm: 10px;
   --radius-md: 16px;
@@ -94,7 +94,7 @@ ul {
 
 .btn-orange {
   background: var(--orange);
-  color: #ffffff;
+  color: var(--slate-950);
 }
 
 .btn-orange:hover {
@@ -262,7 +262,7 @@ ul {
 .hero {
   position: relative;
   padding: 132px 0 84px;
-  background: radial-gradient(circle at 75% 20%, #24363c 0%, var(--slate-900) 68%);
+  background: radial-gradient(circle at 75% 20%, #0284c7 0%, var(--slate-900) 70%);
   overflow: hidden;
 }
 
@@ -466,7 +466,7 @@ ul {
   height: 44px;
   border-radius: 50%;
   background: var(--orange);
-  color: #ffffff;
+  color: var(--slate-950);
   font-weight: 800;
   transition: transform 0.2s ease;
 }
