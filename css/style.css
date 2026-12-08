@@ -1042,8 +1042,37 @@ ul {
 }
 
 @media (max-width: 768px) {
+  .hero {
+    padding: 96px 0 52px;
+  }
+
+  .hero-grid {
+    gap: 28px;
+  }
+
   .hero-orange-wedge {
     display: none;
+  }
+
+  .hero-countdown-overlay {
+    position: static;
+    margin-top: 10px;
+    border-radius: var(--radius-sm);
+  }
+
+  .hero-mini-specs {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .mini-spec {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .mini-spec span {
+    font-size: 0.8rem;
   }
 
   .hero-logos-bar,
@@ -1055,7 +1084,11 @@ ul {
 
   .hero-logos-bar img,
   .footer-logos img {
-    height: 24px;
+    height: 22px;
+  }
+
+  .section {
+    padding: 54px 0;
   }
 
   .nav-links {
@@ -1063,9 +1096,10 @@ ul {
     top: 66px;
     left: 4%;
     right: 4%;
-    background: var(--slate-850);
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: var(--slate-950);
+    border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: var(--radius-md);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45);
     padding: 20px;
     flex-direction: column;
     align-items: stretch;
@@ -1082,6 +1116,10 @@ ul {
     transform: translateY(0);
   }
 
+  .nav-links a {
+    padding: 6px 0;
+  }
+
   .nav-actions .btn {
     display: none;
   }
@@ -1094,19 +1132,80 @@ ul {
     display: flex;
   }
 
-  .hero-mini-specs,
   .slanted-cards-grid,
   .tech-icons-grid,
-  .sustain-icons,
-  .leaders-cards,
+  .leaders-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .slanted-card {
+    clip-path: none;
+    height: 155px;
+  }
+
+  .slanted-label {
+    left: 14px;
+    right: 14px;
+    bottom: 12px;
+    font-size: 0.94rem;
+  }
+
+  .sustain-icons {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .sus-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 4px;
+    font-size: 0.76rem;
+  }
+
+  .split-left {
+    padding: 46px 20px;
+  }
+
+  .split-right {
+    padding: 40px 20px;
+  }
+
+  .split-logos-row {
+    justify-content: center;
+  }
+
+  .split-logos-row img {
+    height: 24px;
+  }
+
   .timeline-grid,
   .terms-grid,
   .footer-grid {
     grid-template-columns: 1fr;
   }
 
+  .terms-hero {
+    padding: 100px 0 44px;
+  }
+
+  .terms-card,
+  .terms-cta-box {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-cta-row .btn,
+  .terms-cta-box .btn {
+    width: 100%;
+  }
+
+  .hero-mini-specs {
+    gap: 8px;
+  }
+
   .slanted-card {
-    clip-path: none;
-    height: 200px;
+    height: 138px;
   }
 }
