@@ -735,13 +735,14 @@ ul {
 /* ========== LEADERS & TIMELINE ========== */
 .hero-leaders-band {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   margin-top: 44px;
   padding: 26px 28px;
   border-radius: var(--radius-lg);
-  background: rgba(0, 20, 112, 0.58);
+  background: rgba(0, 20, 112, 0.94);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(3, 205, 254, 0.28);
+  border: 1px solid rgba(3, 205, 254, 0.35);
+  box-shadow: 0 20px 44px rgba(0, 10, 50, 0.45);
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
   gap: 28px;
