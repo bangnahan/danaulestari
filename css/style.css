@@ -1,29 +1,36 @@
 /* ==========================================================================
-   Danau Lestari Trail Run 2026 - EverPeak Dark Slate & Blaze Orange Theme
+   Danau Lestari Trail Run 2026 - Official KV Brand Theme
+   Palette: #0024bd (Royal Blue), #03cdfe (Cyan), #f05a28 (Orange), #faaf40 (Gold)
+   Font: Futura / Jost geometric
    ========================================================================== */
 
 :root {
-  --slate-950: #06173d;
-  --slate-900: #0b2a6f;
-  --slate-850: #0f3688;
-  --slate-800: #1644a3;
-  --slate-700: #1e54bd;
+  --kv-blue: #0024bd;
+  --kv-cyan: #03cdfe;
+  --kv-orange: #f05a28;
+  --kv-gold: #faaf40;
 
-  --orange: #ffd100;
-  --orange-hover: #fde047;
+  --slate-950: #001470;
+  --slate-900: #0024bd;
+  --slate-850: #052ea8;
+  --slate-800: #0a3bc9;
+  --slate-700: #0d4ce0;
+
+  --orange: #faaf40;
+  --orange-hover: #ffc46b;
   --white: #ffffff;
   --offwhite: #f0f9ff;
   --text-light: #ffffff;
-  --text-slate: #dbeafe;
-  --text-dark: #06173d;
+  --text-slate: #e0f2fe;
+  --text-dark: #001470;
   --text-muted-dark: #334155;
 
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 22px;
 
-  --font-display: 'Montserrat', system-ui, sans-serif;
-  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: 'Futura', 'Jost', 'Montserrat', system-ui, sans-serif;
+  --font-body: 'Futura', 'Jost', 'Plus Jakarta Sans', system-ui, sans-serif;
 }
 
 *,
@@ -167,9 +174,9 @@ ul {
   width: 100%;
   z-index: 1000;
   padding: 16px 0;
-  background: rgba(15, 23, 26, 0.85);
+  background: rgba(0, 20, 112, 0.86);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(3, 205, 254, 0.22);
 }
 
 .navbar-inner {
@@ -262,8 +269,20 @@ ul {
 .hero {
   position: relative;
   padding: 132px 0 84px;
-  background: radial-gradient(circle at 75% 20%, #0284c7 0%, var(--slate-900) 70%);
+  background: radial-gradient(circle at 76% 30%, #03cdfe 0%, #0066e6 36%, #0024bd 74%, #001470 100%);
   overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/images/kaluk-pakis.webp');
+  background-repeat: repeat;
+  background-size: 320px auto;
+  opacity: 0.07;
+  pointer-events: none;
+  z-index: 0;
 }
 
 .hero-orange-wedge {
@@ -272,9 +291,9 @@ ul {
   right: 0;
   width: 36vw;
   height: 100%;
-  background: var(--orange);
+  background: linear-gradient(155deg, var(--kv-orange) 0%, var(--kv-gold) 100%);
   clip-path: polygon(62% 0, 100% 0, 100% 100%, 15% 100%);
-  opacity: 0.92;
+  opacity: 0.9;
   z-index: 0;
 }
 
@@ -353,14 +372,17 @@ ul {
   position: relative;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: 0 26px 54px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(3, 205, 254, 0.35);
+  background: radial-gradient(circle at 50% 38%, rgba(3, 205, 254, 0.45) 0%, #0024bd 70%, #001470 100%);
+  box-shadow: 0 26px 54px rgba(0, 14, 70, 0.55);
+  padding: 20px 20px 92px;
 }
 
 .hero-visual-card img {
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 24px rgba(0, 14, 70, 0.45));
 }
 
 .hero-countdown-overlay {
@@ -537,17 +559,20 @@ ul {
   position: relative;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(3, 205, 254, 0.28);
+  background: radial-gradient(circle at 55% 40%, rgba(3, 205, 254, 0.25) 0%, #001c8f 65%, #001470 100%);
+  padding: 22px;
 }
 
 .tech-orange-wedge {
   position: absolute;
   top: 0;
   left: 0;
-  width: 50%;
+  width: 48%;
   height: 100%;
-  background: var(--orange);
-  clip-path: polygon(0 0, 100% 0, 35% 100%, 0 100%);
+  background: linear-gradient(160deg, var(--kv-orange) 0%, var(--kv-gold) 100%);
+  clip-path: polygon(0 0, 100% 0, 32% 100%, 0 100%);
+  opacity: 0.92;
   z-index: 0;
 }
 
@@ -555,9 +580,9 @@ ul {
   position: relative;
   z-index: 1;
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  opacity: 0.92;
+  max-height: 390px;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.48));
 }
 
 .tech-icons-grid {
@@ -837,13 +862,28 @@ ul {
 
 /* ========== SYARAT & KETENTUAN PAGE ========== */
 .terms-hero {
+  position: relative;
   padding: 136px 0 64px;
-  background: radial-gradient(circle at 50% 0%, #24363c 0%, var(--slate-900) 75%);
+  background: radial-gradient(circle at 50% 0%, #03cdfe 0%, #0050d8 42%, var(--slate-900) 80%, var(--slate-950) 100%);
   text-align: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(3, 205, 254, 0.24);
+  overflow: hidden;
+}
+
+.terms-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/images/kaluk-pakis.webp');
+  background-repeat: repeat;
+  background-size: 280px auto;
+  opacity: 0.06;
+  pointer-events: none;
 }
 
 .terms-hero-inner {
+  position: relative;
+  z-index: 1;
   max-width: 800px;
 }
 
