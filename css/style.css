@@ -733,6 +733,35 @@ ul {
 }
 
 /* ========== LEADERS & TIMELINE ========== */
+.hero-leaders-band {
+  position: relative;
+  z-index: 2;
+  margin-top: 44px;
+  padding: 26px 28px;
+  border-radius: var(--radius-lg);
+  background: rgba(0, 20, 112, 0.58);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(3, 205, 254, 0.28);
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-leaders-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+  font-weight: 800;
+  line-height: 1.12;
+  margin-bottom: 10px;
+}
+
+.hero-leaders-copy p {
+  color: var(--text-slate);
+  font-size: 0.94rem;
+  max-width: 400px;
+}
+
 .leaders-band {
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
@@ -749,8 +778,8 @@ ul {
 }
 
 .leader-dark-card {
-  background: var(--slate-800);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: radial-gradient(circle at 50% 35%, rgba(3, 205, 254, 0.28) 0%, rgba(0, 36, 189, 0.85) 75%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-bottom: 4px solid var(--orange);
   border-radius: var(--radius-md);
   padding: 12px 12px 6px;
@@ -762,7 +791,7 @@ ul {
 }
 
 .schedule-block {
-  padding-top: 52px;
+  padding-top: 0;
 }
 
 .timeline-grid {
@@ -1187,6 +1216,7 @@ ul {
 /* ========== RESPONSIVE ========== */
 @media (max-width: 1024px) {
   .hero-grid,
+  .hero-leaders-band,
   .activity-layout,
   .tech-split,
   .split-commitment,
@@ -1216,6 +1246,12 @@ ul {
 
   .hero-grid {
     gap: 28px;
+  }
+
+  .hero-leaders-band {
+    margin-top: 28px;
+    padding: 20px 18px;
+    gap: 18px;
   }
 
   .hero-orange-wedge {
