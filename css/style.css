@@ -199,6 +199,10 @@ ul {
   display: block;
 }
 
+.footer-brand-logo {
+  height: 68px;
+}
+
 .brand-mark svg {
   width: 34px;
   height: 26px;
