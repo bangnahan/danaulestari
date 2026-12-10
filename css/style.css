@@ -645,6 +645,151 @@ ul {
   color: var(--text-slate);
 }
 
+/* ========== JERSEY SIZE CHART ========== */
+.size-chart-card {
+  margin-top: 44px;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background: rgba(0, 20, 112, 0.72);
+  border: 1px solid rgba(3, 205, 254, 0.28);
+  box-shadow: 0 18px 38px rgba(0, 10, 50, 0.32);
+}
+
+.size-chart-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.size-chart-head h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.3vw, 1.7rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.size-chart-head h3 em {
+  font-style: italic;
+  color: var(--orange);
+}
+
+.size-chart-unit {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate-950);
+  background: var(--orange);
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.size-chart-body {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.jersey-diagram {
+  background: radial-gradient(circle at 50% 42%, rgba(3, 205, 254, 0.22) 0%, rgba(0, 36, 189, 0.5) 75%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.jersey-diagram svg {
+  width: 100%;
+  max-width: 220px;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.jersey-diagram p {
+  font-size: 0.8rem;
+  color: var(--text-slate);
+  line-height: 1.45;
+}
+
+.size-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.size-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.size-table th {
+  background: rgba(3, 205, 254, 0.2);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.size-table td {
+  padding: 9px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text-slate);
+  font-weight: 600;
+}
+
+.size-table tr:last-child td {
+  border-bottom: none;
+}
+
+.size-table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.size-table td:first-child {
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--orange);
+}
+
+.jersey-specs-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.jersey-spec-pill {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .size-chart-card {
+    padding: 20px 16px;
+  }
+  .size-chart-body {
+    grid-template-columns: 1fr;
+  }
+  .jersey-specs-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* ========== DIAGONAL SPLIT (TENTANG & SUSTAINABILITY) ========== */
 .split-commitment {
   display: grid;
