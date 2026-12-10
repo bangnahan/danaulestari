@@ -579,9 +579,18 @@ ul {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
+  grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   align-items: center;
+}
+
+.tech-visual-pair img:first-child {
+  grid-column: 1 / -1;
+  max-height: 240px;
+}
+
+.tech-visual-pair img:not(:first-child) {
+  max-height: 195px;
 }
 
 .tech-orange-wedge {
