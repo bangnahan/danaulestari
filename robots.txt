@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dltrpekanbaru.com/sitemap.xml
