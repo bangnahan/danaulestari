@@ -919,6 +919,52 @@ ul {
   }
 }
 
+/* ========== SURAT KUASA RPC BANNER ========== */
+.rpc-kuasa-banner {
+  margin-top: 28px;
+  padding: 22px 26px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(0, 36, 189, 0.72) 0%, rgba(3, 205, 254, 0.16) 100%);
+  border: 1px solid rgba(3, 205, 254, 0.32);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.rpc-kuasa-copy {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  max-width: 680px;
+}
+
+.rpc-kuasa-icon {
+  font-size: 1.65rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.rpc-kuasa-copy strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.rpc-kuasa-copy p {
+  font-size: 0.9rem;
+  color: var(--text-slate);
+  line-height: 1.5;
+}
+
+.terms-kuasa-action {
+  margin-top: 14px;
+}
+
 /* ========== DIAGONAL SPLIT (TENTANG & SUSTAINABILITY) ========== */
 .split-commitment {
   display: grid;
